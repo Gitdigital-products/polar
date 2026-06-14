@@ -23,7 +23,7 @@
     "knip": "^5.86.0",
     "only-allow": "1.2.2",
     "oxfmt": "^0.41.0",
-    "turbo": "^2.8.9"
+    "turbo": "^2.9.14"
   },
   "resolutions": {
     "sharp": "0.33.3"
